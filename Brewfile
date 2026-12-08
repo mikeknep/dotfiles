@@ -16,6 +16,7 @@ brew "httpie"
 brew "jo"
 brew "jq"
 brew "lazygit"
+brew "libgit2" # needed for git-delta
 brew "neovim"
 brew "node"
 brew "reattach-to-user-namespace"
